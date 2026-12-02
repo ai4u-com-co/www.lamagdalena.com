@@ -19,7 +19,7 @@
     "vitest": "^3.2.7"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^3.0.74",
+    "@ai-sdk/anthropic": "^3.0.146",
     "@ai-sdk/react": "^3.0.177",
     "@ai4u/config": "github:ai4u-com-co/config#v0.2.0",
     "@ai4u/design-system": "github:ai4u-com-co/sistemaDiseno#v1.4.1",
